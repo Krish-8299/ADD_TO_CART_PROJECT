@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-COMMERCE HOMEPAGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <nav class="navbar container">
+
+        <div class="logo">
+            <img src="https://new.axilthemes.com/demo/template/etrade/assets/images/logo/logo.png" alt="Logo">
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item dropdown">
+                <span>Home</span>
+                <ul class="dropdown-menu">
+                    <li><span>Home 1</span></li>
+                    <li><span>Home 2</span></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <span>Shop</span>
+                <ul class="dropdown-menu">
+                    <li><span>Shop Grid</span></li>
+                    <li><span>Shop List</span></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <span>Pages</span>
+                <ul class="dropdown-menu">
+                    <li><span>About</span></li>
+                    <li><span>FAQ</span></li>
+                </ul>
+            </li>
+            <li class="nav-item"><span>About</span></li>
+            <li class="nav-item dropdown">
+                <span>Blog</span>
+                <ul class="dropdown-menu">
+                    <li><span>Blog List</span></li>
+                    <li><span>Blog Details</span></li>
+                </ul>
+            </li>
+            <li class="nav-item"><span>Contact</span></li>
+        </ul>
+
+        <div class="search-box">
+            <i class="ri-search-line"></i>
+            <input type="text" placeholder="What are you looking for?">
+        </div>
+
+        <div class="icons">
+            <div class="icon"><i class="ri-heart-line"></i></div>
+            <a href="cart.html" class="icon cart">
+                <i class="ri-shopping-cart-line"></i>
+                <span class="badge" id="cart-badge">0</span>
+            </a>
+            <div class="icon"><i class="ri-user-line"></i></div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 col-md-12 mb-5">
+                    <span class="tagline">
+                        <i class="ri-fire-line"></i> Largest NFT marketplace
+                    </span>
+                    <h1 class="hero-title">
+                        Discover, collect, and sell extraordinary NFTs
+                    </h1>
+                    <button class="explore-btn">
+                        Explore <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+
+                <div class="col-lg-6 col-md-12 text-center hero-slider-container">
+                    <div class="slider-controls">
+                        <button class="slider-arrow" id="prev-card">
+                            <i class="ri-arrow-left-line"></i>
+                        </button>
+                        <button class="slider-arrow" id="next-card">
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+
+                    <div class="hero-cards-wrapper d-flex justify-content-start" id="hero-cards-wrapper">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section py-5">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <span class="cat-tag">
+                        <i class="ri-apps-line"></i> The Categories
+                    </span>
+                    <h2 class="cat-title">Browse by Category</h2>
+                </div>
+
+                <div class="cat-arrows d-flex gap-2">
+                    <button class="arrow-btn" id="cat-prev">
+                        <i class="ri-arrow-left-line"></i>
+                    </button>
+                    <button class="arrow-btn" id="cat-next">
+                        <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-boxes-wrapper" id="category-boxes-wrapper">
+            </div>
+
+        </div>
+    </section>
+    <section class="most-sold-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="best-tag">
+                    <i class="ri-star-fill"></i> Most Sold
+                </span>
+                <h2 class="best-title">Most Sold Last 7 Days</h2>
+            </div>
+
+            <div class="row g-4" id="most-sold-wrapper">
+            </div>
+
+        </div>
+    </section>
+    <footer class="etrade-footer">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="https://new.axilthemes.com/demo/template/etrade/assets/images/logo/logo.png" alt="Logo">
+                </div>
+
+                <p>
+                    685 Market Street<br>
+                    Las Vegas, LA 95820,<br>
+                    United States.
+                </p>
+
+                <div class="social-icons">
+                    <i class="ri-facebook-fill"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-twitter-x-line"></i>
+                    <i class="ri-linkedin-fill"></i>
+                    <i class="ri-discord-fill"></i>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>ABOUT</h4>
+                <ul>
+                    <li><a>About</a></li>
+                    <li><a>Who We Are</a></li>
+                    <li><a>Latest Post</a></li>
+                    <li><a>New Arrival</a></li>
+                    <li><a>Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>ACCOUNT</h4>
+                <ul>
+                    <li><a>My Account</a></li>
+                    <li><a>Login / Register</a></li>
+                    <li><a>Cart</a></li>
+                    <li><a>Wishlist</a></li>
+                    <li><a>Shop</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>SUPPORT</h4>
+                <ul>
+                    <li><a>Privacy Policy</a></li>
+                    <li><a>Terms Of Use</a></li>
+                    <li><a>FAQ</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="./assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
